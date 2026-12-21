@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Détail du film</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/movie.css">
+    <link rel="stylesheet" href="css/custom.css" />
+
+    <!--- google font link-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+    <!-- Fontawesome Link for Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- navbar starts -->
+    <header>
+      <nav class="navbar">
+        <div class="logo">
+          <a href=""><img src="images/logo.svg" alt="" /></a>
+        </div>
+        <ul class="nav-list">
+          <div class="logo">
+            <a href=""><img src="images/logo.svg" alt=""></a>
+            <button class="close"><i class="fa-solid fa-xmark"></i></button>
+          </div>
+          <li class="home"><a href="">accueil</a></li>
+          <li><a href="">films</a></li>
+          <li><a href="">séries TV</a></li>
+          <li><a href="">web-séries</a></li>
+          <li><a href="">tarifs</a></li>
+          <button class="btn">CONNEXION</button>
+        </ul>
+        <div class="hamburger">
+          <div class="line"></div>
+          <div class="line"></div>
+        </div>
+      </nav>
+        <div class="search-bar">
+        <div class="search-container">
+          <div class="autocomplete-wrapper">
+            <i class="fa-solid fa-magnifying-glass search-icon"></i>
+            <input type="search" id="search-input" placeholder="Rechercher un film ou un genre..." autocomplete="off" />
+            <ul id="autocomplete-list" class="autocomplete-list"></ul>
+          </div>
+          <button type="button" id="btn-mic" aria-label="Recherche vocale"><i class="fa-solid fa-microphone"></i></button>
+        </div>
+      </div>
+    </header>
+
+    <!-- movie-detail section start  -->
+    <section class="movie-detail">
+        <div class="main">
+            <div class="img">
+                <a href=""><img src="images/movie-4.png" alt=""></a>
+                <i class="fa-regular fa-circle-play"></i>
+            </div>
+            <div class="content">
+                <strong>Nouveaux épisodes</strong>
+                <h4>Free <span>Guy</span></h4>
+                <div class="badge-genre">
+                    <div class="badge">
+                        <span>PG 13</span>
+                        <span>HD</span>
+                    </div>
+                    <div class="genre">
+                        <a href="">Comédie</a>,
+                        <a href="">Action</a>,
+                        <a href="">Aventure</a>,
+                        <a href="">Science-fiction</a>
+                    </div>
+                </div>
+                <div class="date-time">
+                    <span><i class="fa-solid fa-calendar-days"></i> 2021</span>
+                    <span><i class="fa-regular fa-clock"></i> 115 min</span>
+                </div>
+                <p>Guy, un employé de banque, découvre qu'il n'est qu'un personnage secondaire dans Free City, un jeu vidéo en monde ouvert qui va bientôt être mis hors ligne.</p>
+                <div class="detail-actions">
+                  <button>
+                    <i class="bi bi-share-fill"></i>
+                    <span>Partager</span>
+                  </button>
+                  <div class="prime">
+                    <h5>Prime Video</h5>
+                    <small>Chaînes de streaming</small>
+                  </div>
+                  <div class="btn">
+                    <button><i class="fa-solid fa-play"></i> Regarder</button>
+                  </div>
+                </div>
+            </div>
+        </div>
+        <div class="download-btn">
+            <a href="images/movie-4.png" download>télécharger <i class="fa-solid fa-download"></i></a>
+        </div>
+    </section>
+
+    <!-- tvs series section starts  -->
+    <section class="tv-series same">
+      <div class="header">
+        <small>meilleures séries TV</small>
+        <h4>Les meilleures séries TV du monde</h4>
+      </div>
+      <div class="movie-card">
+        <ul class="wrapper">
+          <li class="card">
+            <div class="img">
+              <a href=""><img src="images/series-1.png" alt="" /></a>
+            </div>
+            <div class="title">
+              <a href=""><h4>Moon Knight</h4></a>
+              <span>2022</span>
+            </div>
+            <div class="footer">
+              <span>2K</span>
+              <div class="time-rating">
+                <span><i class="fa-regular fa-clock"></i> 47 min</span>
+                <span><i class="fa-solid fa-star"></i> 8.6</span>
+              </div>
+            </div>
+          </li>
+          <li class="card">
+            <div class="img">
+              <a href=""><img src="images/series-2.png" alt="" /></a>
+            </div>
+            <div class="title">
+              <a href=""><h4>Halo</h4></a>
+              <span>2022</span>
+            </div>
+            <div class="footer">
+              <span>2K</span>
+              <div class="time-rating">
+                <span><i class="fa-regular fa-clock"></i> 59 min</span>
+                <span><i class="fa-solid fa-star"></i> 8.8</span>
+              </div>
+            </div>
+          </li>
+          <li class="card">
+            <div class="img">
+              <a href=""><img src="images/series-3.png" alt="" /></a>
+            </div>
+            <div class="title">
+              <a href=""><h4>Viking valhalla</h4></a>
+              <span>2022</span>
+            </div>
+            <div class="footer">
+              <span>2K</span>
+              <div class="time-rating">
+                <span><i class="fa-regular fa-clock"></i> 51 min</span>
+                <span><i class="fa-solid fa-star"></i> 8.3</span>
+              </div>
+            </div>
+          </li>
+          <li class="card">
+            <div class="img">
+              <a href=""><img src="images/series-4.png" alt="" /></a>
+            </div>
+            <div class="title">
+              <a href=""><h4>Money Heist</h4></a>
+              <span>2017</span>
+            </div>
+            <div class="footer">
+              <span>4K</span>
+              <div class="time-rating">
+                <span><i class="fa-regular fa-clock"></i> 70 min</span>
+                <span><i class="fa-solid fa-star"></i> 8.3</span>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- footer section start -->
+    <footer>
+      <div class="main">
+        <div class="footer-top">
+          <nav>
+            <div class="logo">
+              <img src="images/logo.svg" alt="" />
+            </div>
+            <ul class="list">
+              <li><a href="">accueil</a></li>
+              <li><a href="">films</a></li>
+              <li><a href="">séries TV</a></li>
+              <li><a href="">web-séries</a></li>
+              <li><a href="">tarifs</a></li>
+            </ul>
+          </nav>
+          <hr />
+          <div class="links">
+            <div class="text-links">
+              <a href="">FAQ</a>
+              <a href="">centre d'aide</a>
+              <a href="">conditions d'utilisation</a>
+              <a href="">confidentialité</a>
+            </div>
+            <div class="social-links">
+              <a href=""><i class="fa-brands fa-facebook"></i></a>
+              <a href=""><i class="fa-brands fa-twitter"></i></a>
+              <a href=""><i class="fa-brands fa-pinterest"></i></a>
+              <a href=""><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <div class="copyright">
+            <p>&#169; 2022 <a href="">FilmLane</a>. Tous droits réservés</p>
+          </div>
+          <div class="img">
+            <img src="images/footer-bottom-img.png" alt="" />
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Modal : notation 5 etoiles -->
+    <div class="modal-overlay" id="overlay-rating">
+      <div class="modal">
+        <button class="close-modal" id="close-rating">&times;</button>
+        <h2>Notez ce film</h2>
+        <img id="current-movie-img" src="" alt="" style="width:100%;height:220px;object-fit:cover;border-radius:8px;margin:0 auto 15px;display:block;">
+        <div id="current-movie-title" style="font-size:20px;color:#fff;text-align:center;margin-bottom:10px;"></div>
+        <div class="rating-stars" id="stars">
+          <input type="radio" id="star1" name="rating" value="1"><label for="star1"></label>
+          <input type="radio" id="star2" name="rating" value="2"><label for="star2"></label>
+          <input type="radio" id="star3" name="rating" value="3"><label for="star3"></label>
+          <input type="radio" id="star4" name="rating" value="4"><label for="star4"></label>
+          <input type="radio" id="star5" name="rating" value="5"><label for="star5"></label>
+        </div>
+        <div class="rating-result" id="rating-result">Aucune note sélectionnée</div>
+        <button class="btn-primary" id="btn-see-reco" style="display:block;margin:20px auto 0;">Voir mes recommandations</button>
+      </div>
+    </div>
+
+    <!-- Modal : recommandations Top-K -->
+    <div class="modal-overlay" id="overlay-reco">
+      <div class="modal">
+        <button class="close-modal" id="close-reco">&times;</button>
+        <h2>Recommandations pour vous</h2>
+        <div id="reco-title" style="font-size:17px;color:#cecaca;text-align:center;margin-bottom:18px;line-height:1.5;"></div>
+        <div id="reco-movie" style="font-size:20px;color:#e2d703;font-weight:700;text-align:center;margin-bottom:8px;"></div>
+        <div id="reco-rating" style="font-size:14px;color:#bdbdbd;text-align:center;margin-bottom:18px;"></div>
+        <div id="reco-grid" class="reco-grid"></div>
+      </div>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script src="js/navbar.js"></script>
+    <script type="module" src="js/api.js"></script>
+    <script src="js/recommendations.js"></script>
+    <script src="js/voice.js"></script>
+
+  </body>
+</html>
